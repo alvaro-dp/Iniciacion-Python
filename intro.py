@@ -1,0 +1,65 @@
+#1. Variables
+nombre_curso = '   Python   ' #asigna un espacio en la RAM
+print(nombre_curso, type(nombre_curso))
+CantidadAlumnos = 110
+PuntajeQ1 = 9.2
+estaAprobado = False
+
+#2. Strings Cadenas
+descripcion_curso = ''' 
+El lemguaje que esta hasta en la sopa, aprende ciencia de datos, ML, backend, etc
+Exitos... 
+''' # gracias a  las triples comillas podemos escribir un string de varias lineas""""""
+print(descripcion_curso)
+
+print(len(descripcion_curso)) #len() cuenta los caracteres de la cadena
+print(nombre_curso[0:8]) #[desde:hasta] [5:]
+
+# 3. Format Strings
+proposito_curso = 'ciencia de datos'
+VarConcatenada = f"{nombre_curso} para {proposito_curso}"
+print(VarConcatenada)
+
+# 4. Metodos de String, podemos encadenar metodos miCadena.strip().capitalize()
+print(nombre_curso.upper()) #convierte todo en mayuscula
+print(nombre_curso.lower()) #convierte todo en minuscula
+print(proposito_curso.capitalize()) #convierte la cadena en tipo oracion
+print(proposito_curso.title()) #convierte las primeras letras en mayuscula
+print(proposito_curso.strip()) #quita los espacios en blanco de la derecha ( rstrip() ) e hizquierda ( lstrip() )
+
+print(proposito_curso.find("dat")) # nos devuelve el indice de la primera concurrencia, si no encuentra la cadena devuelve -1
+print(proposito_curso.replace("dat", "metadat")) #busca y remplaza
+print("ciencia" not in descripcion_curso) #te devuelve un booleano a diferencia de find()
+
+#5. Secuencias de Escape \
+escapesPy = "muestra \' \" comillas dobles o simples \n Un salto de linea \\"
+print(escapesPy)
+
+#6. numeros y funciones
+imaginario = 2 +2j #j
+integer = 3
+integer /= 5 #0.6
+print(integer)
+
+round(105.7) # devuelve el numero entero mas cercano output:106
+abs(-77) #valor absoluto output:77
+
+# metodos principales de math
+import math
+
+math.ceil(1.1) # output:2 el mayor mas cercano
+math.floor(1.999) # output:1 el menor mas cercano
+math.isnan(23) #sirve si le pasamos numeros reales y pregunta si no es un numero output:False
+math.pow(10,3) #exponentes
+math.sqrt(9) #raiz
+
+#7. Ejerciod de Calculadora
+
+n1 = input("ingresa n1: ")
+n2 = input("ingresa n2: ")
+print(f"la suma de {n1} y {n2} es {int(n1)+int(n2)}")
+
+#transformaciones
+#str(dato) 
+#float()
+#bool()
