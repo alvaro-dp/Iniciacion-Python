@@ -27,8 +27,21 @@ print(proposito_curso.capitalize()) #convierte la cadena en tipo oracion
 print(proposito_curso.title()) #convierte las primeras letras en mayuscula
 print(proposito_curso.strip()) #quita los espacios en blanco de la derecha ( rstrip() ) e hizquierda ( lstrip() )
 
-print(proposito_curso.find("dat")) # nos devuelve el indice de la primera concurrencia, si no encuentra la cadena devuelve -1
+#busqueda
+print(proposito_curso.find("dat")) # buscamos una cadena en otra, nos devuelve el indice de la primera concurrencia, si no encuentra la cadena devuelve -1
+print(proposito_curso.index("dat")) # Funciona de igual manera que find, pero si no encuentra el valor lanza un error
+
+print(proposito_curso.isnumeric()) #si es numerico True o False
+print(proposito_curso.isalpha()) #si es alfanumerico True o False
+
+print(proposito_curso.count("a")) # cuenta las coincidencias, verifica cuantas veces esta la cadena
+print(len(proposito_curso)) # len() es una funcion y cuenta los caracteres de una cadena
+
+print(proposito_curso.startswith("dat")) # verifica si empieza con ese caracterer True o False
+print(proposito_curso.endswith("dat")) # verifica si termina con ese caracterer True o False
+
 print(proposito_curso.replace("dat", "metadat")) #busca y remplaza
+print(proposito_curso.split(",")) #nos devuelve una matriz, una kista separado por el delimitador pasado
 print("ciencia" not in descripcion_curso) #te devuelve un booleano a diferencia de find()
 
 #5. Secuencias de Escape \
@@ -63,3 +76,15 @@ print(f"la suma de {n1} y {n2} es {int(n1)+int(n2)}")
 #str(dato) 
 #float()
 #bool()
+
+mi_lista = ["alvaro", 27, True] #matriz
+mi_tupla = ("alvaro", 27, True) #a diferencia de la lista no se puede modificar
+# para mostrar es con corchetes mi_tupla[2]: True
+
+mi_conjunto = {"alvaro", 27, True}  # set, no se puede modificar pero si redefinir y no muestra duplicados cuando lo imprimes. No se puede acceder a ellos por indices solo se accede por bucles
+
+mi_diccionario = {
+    "nombre" : "Alvaro", "cargo" : "Ing", "age": 27
+}
+# se accede por mi_diccionario["nombre"]: Alvaro
+
